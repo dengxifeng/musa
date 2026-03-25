@@ -1,0 +1,39 @@
+{
+  "name": "@dengxifeng/musa",
+  "version": "0.1.0",
+  "description": "CLI tool for generating, editing, and restoring images via OpenRouter API",
+  "type": "module",
+  "bin": {
+    "musa": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "files": [
+    "dist",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "image-generation",
+    "openrouter",
+    "cli",
+    "ai",
+    "gemini"
+  ],
+  "author": "dengxifeng",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@openrouter/sdk": "^0.9.11",
+    "commander": "^13.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.12",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
