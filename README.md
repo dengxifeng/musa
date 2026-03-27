@@ -29,7 +29,7 @@ musa generate "a watercolor painting of a fox in a snowy forest"
 Options:
 
 ```
--m, --model <model>        Model name (default: black-forest-labs/flux.2-pro)
+-m, --model <model>        Model name (default: google/gemini-2.5-flash-image)
 -n, --count <n>            Number of images to generate (default: 1)
     --aspect-ratio <ratio>  Aspect ratio (e.g. 16:9, 1:1, 9:16)
     --size <size>           Image size (e.g. 1024x1024)
@@ -48,7 +48,7 @@ The output image automatically preserves the aspect ratio of the input.
 Options:
 
 ```
--m, --model <model>   Model name (default: black-forest-labs/flux.2-pro)
+-m, --model <model>   Model name (default: google/gemini-2.5-flash-image)
 -o, --output <dir>    Output directory (default: ~/.musa/cache)
 -f, --format <fmt>    Output format: png or jpeg (default: png)
 ```
@@ -63,7 +63,7 @@ musa restore old-photo.jpg "remove scratches and enhance colors"
 Options:
 
 ```
--m, --model <model>   Model name (default: black-forest-labs/flux.2-pro)
+-m, --model <model>   Model name (default: google/gemini-2.5-flash-image)
 -o, --output <dir>    Output directory (default: ~/.musa/cache)
 -f, --format <fmt>    Output format: png or jpeg (default: png)
 ```

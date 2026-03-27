@@ -7,7 +7,7 @@ export const editCommand = new Command("edit")
   .description("Edit an image using text instructions")
   .argument("<input-image>", "Path to the input image")
   .argument("<prompt>", "Text instructions for editing the image")
-  .option("-m, --model <model>", "Model name (default: black-forest-labs/flux.2-pro)")
+  .option("-m, --model <model>", "Model name (default: google/gemini-2.5-flash-image)")
   .option("-o, --output <dir>", "Output directory (default: ~/.musa/cache)")
   .option("-f, --format <fmt>", "Output format (png or jpeg)", "png")
   .action(async (inputImage: string, prompt: string, opts) => {

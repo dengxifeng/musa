@@ -6,7 +6,7 @@ import { ensureOutputDir, generateFilename, saveImage } from "../utils.js";
 export const generateCommand = new Command("generate")
   .description("Generate images from text prompts")
   .argument("<prompt>", "Text description of the image to generate")
-  .option("-m, --model <model>", "Model name (default: black-forest-labs/flux.2-pro)")
+  .option("-m, --model <model>", "Model name (default: google/gemini-2.5-flash-image)")
   .option("-n, --count <n>", "Number of images to generate", "1")
   .option("--aspect-ratio <ratio>", "Aspect ratio (e.g. 16:9, 1:1)")
   .option("--size <size>", "Image size (e.g. 1024x1024)")

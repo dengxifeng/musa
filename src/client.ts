@@ -1,7 +1,7 @@
 import { OpenRouter } from "@openrouter/sdk";
 import { readImageAsDataUrl, getImageSize } from "./utils.js";
 
-const DEFAULT_MODEL = "black-forest-labs/flux.2-pro";
+const DEFAULT_MODEL = "google/gemini-2.5-flash-image";
 
 export interface ImageOptions {
   model?: string;
@@ -71,7 +71,7 @@ function getClient(): OpenRouter {
         "Get your key at https://openrouter.ai/keys",
     );
   }
-  return new OpenRouter({ apiKey });
+  return new OpenRouter({ apiKey, httpReferer: "https://github.com/dengxifeng/musa", xTitle: "musa" });
 }
 
 function getModel(optionModel?: string): string {
